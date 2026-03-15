@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose from our range of dog boarding packages: Basic, Premium, and VIP. Transparent pricing with detailed inclusions for every budget.">
+    <title>Packages & Pricing | Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/rtl.css">
+</head>
+<body>
+    <!-- Accessibility Quick-Access Bar -->
+    <div class="accessibility-bar">
+        <div class="container">
+            <a href="#main-content" class="skip-link-visible">⌨ Skip to main content</a>
+            <button id="font-size-toggle" class="a11y-btn" aria-label="Increase text size">A+ Text Size</button>
+        </div>
+    </div>
+    
+    <header role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Loving Homes</h1>
+                    <p class="tagline" data-translate="tagline">Where Your Dog Feels at Home</p>
+                </div>
+                <div class="header-right">
+                    <div class="language-toggle">
+                        <button id="lang-en" class="lang-btn active" aria-label="Switch to English" data-lang="en">EN</button>
+                        <button id="lang-zh" class="lang-btn" aria-label="Switch to Traditional Chinese" data-lang="zh">中</button>
+                        <button id="lang-ar" class="lang-btn" aria-label="Switch to Arabic" data-lang="ar">ع</button>
+                    </div>
+                    <nav role="navigation" aria-label="Main navigation">
+                        <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                        <ul class="nav-menu">
+                            <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                            <li><a href="services.html" data-translate="nav_services">Services</a></li>
+                            <li><a href="packages.html" aria-current="page" data-translate="nav_packages">Packages</a></li>
+                            <li><a href="contact.html" data-translate="nav_contact">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="header-hours">
+                <p data-translate="header_hours">Open Daily: 9am - 6pm | <a href="contact.html">Contact Us</a></p>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Packages</h1>
+                <p class="page-intro">Choose the perfect package for your pet's stay</p>
+            </div>
+        </section>
+
+        <!-- Package Cards -->
+        <section class="packages-section">
+            <div class="container">
+                <div class="packages-grid">
+                    <!-- Basic Package -->
+                    <div class="package-card">
+                        <h2>Basic</h2>
+                        <div class="package-price">
+                            <span class="price-amount">HK$ 380</span>
+                            <span class="price-period">per day</span>
+                        </div>
+                        <ul class="package-features">
+                            <li>✓ Climate-controlled private suite</li>
+                            <li>✓ Comfortable bedding</li>
+                            <li>✓ 2 daily exercise sessions</li>
+                            <li>✓ Premium quality meals</li>
+                            <li>✓ Daily photo updates</li>
+                            <li>✓ 24/7 supervision</li>
+                            <li>✓ Basic grooming before departure</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-secondary">Select Package</a>
+                    </div>
+
+                    <!-- Premium Package -->
+                    <div class="package-card">
+                        <h2>Premium</h2>
+                        <div class="package-price">
+                            <span class="price-amount">HK$ 580</span>
+                            <span class="price-period">per day</span>
+                        </div>
+                        <ul class="package-features">
+                            <li>✓ Everything in Basic, plus:</li>
+                            <li>✓ Larger suite with window</li>
+                            <li>✓ 3 daily exercise sessions</li>
+                            <li>✓ Personalized meal plan</li>
+                            <li>✓ Daily video updates</li>
+                            <li>✓ Extended playtime</li>
+                            <li>✓ Full grooming service</li>
+                            <li>✓ Individual attention sessions</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-secondary">Select Package</a>
+                    </div>
+
+                    <!-- VIP Package (Featured) -->
+                    <div class="package-card package-featured">
+                        <div class="package-badge">Most Popular</div>
+                        <h2>VIP</h2>
+                        <div class="package-price">
+                            <span class="price-amount">HK$ 880</span>
+                            <span class="price-period">per day</span>
+                        </div>
+                        <ul class="package-features">
+                            <li>✓ Everything in Premium, plus:</li>
+                            <li>✓ Luxury VIP suite (largest)</li>
+                            <li>✓ Orthopedic memory foam bed</li>
+                            <li>✓ Unlimited exercise sessions</li>
+                            <li>✓ Gourmet meal options</li>
+                            <li>✓ Real-time photo/video updates</li>
+                            <li>✓ One-on-one staff attention</li>
+                            <li>✓ Premium grooming & spa treatment</li>
+                            <li>✓ Customized activity schedule</li>
+                            <li>✓ Special treats & toys</li>
+                            <li>✓ Priority booking</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary">Select Package</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Package Comparison Table -->
+        <section class="comparison-section">
+            <div class="container">
+                <h2>Package Comparison</h2>
+                <p class="section-intro">Compare features across all packages</p>
+                <div class="comparison-table-wrapper">
+                    <table class="comparison-table" role="table" aria-label="Package feature comparison">
+                        <thead>
+                            <tr>
+                                <th scope="col">Feature</th>
+                                <th scope="col">Basic</th>
+                                <th scope="col">Premium</th>
+                                <th scope="col">VIP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Private Suite</th>
+                                <td>✓</td>
+                                <td>✓ (Larger)</td>
+                                <td>✓ (Luxury)</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Daily Exercise Sessions</th>
+                                <td>2</td>
+                                <td>3</td>
+                                <td>Unlimited</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Meal Plan</th>
+                                <td>Standard</td>
+                                <td>Personalized</td>
+                                <td>Gourmet Options</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Photo Updates</th>
+                                <td>Daily</td>
+                                <td>Daily</td>
+                                <td>Real-time</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Video Updates</th>
+                                <td>—</td>
+                                <td>Daily</td>
+                                <td>Real-time</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Grooming Service</th>
+                                <td>Basic</td>
+                                <td>Full</td>
+                                <td>Premium Spa</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Individual Attention</th>
+                                <td>Standard</td>
+                                <td>Sessions</td>
+                                <td>One-on-One</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Bedding</th>
+                                <td>Comfortable</td>
+                                <td>Comfortable</td>
+                                <td>Orthopedic</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Special Treats</th>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>✓</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Priority Booking</th>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>✓</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Additional Information -->
+        <section class="package-info">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Multi-Day Discounts</h3>
+                        <p>Save 10% on stays of 7+ days, 15% on stays of 14+ days. Discounts apply to all packages.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Add-On Services</h3>
+                        <p>Enhance your pet's stay with additional services: training sessions, special dietary requirements, extended playtime, and more.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Special Needs</h3>
+                        <p>We accommodate senior dogs, puppies, and dogs with medical needs. Additional care charges may apply - contact us to discuss.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Book Your Package?</h2>
+                <p>Contact us to check availability and reserve your pet's stay</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Contact Us to Book</a>
+                    <a href="contact.html?service=availability" class="btn btn-secondary">Check Availability</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Loving Homes</h3>
+                    <p>Premium dog boarding and pet care services in Hong Kong</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>123 Pet Care Road<br>Hong Kong</p>
+                    <p>Phone: +852 1234 5678</p>
+                    <p>Email: info@lovinghomes.hk</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Monday - Friday: 9am - 6pm<br>Saturday - Sunday: 10am - 4pm</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Loving Homes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top" style="display: none;">
+        ↑
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/translate.js"></script>
+</body>
+</html>

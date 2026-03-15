@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Loving Homes dog hotel in Hong Kong. Book a stay, check availability, or ask questions. We respond within 24 hours.">
+    <title>Contact Us | Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/rtl.css">
+</head>
+<body>
+    <!-- Accessibility Quick-Access Bar -->
+    <div class="accessibility-bar">
+        <div class="container">
+            <a href="#main-content" class="skip-link-visible">⌨ Skip to main content</a>
+            <button id="font-size-toggle" class="a11y-btn" aria-label="Increase text size">A+ Text Size</button>
+        </div>
+    </div>
+    
+    <header role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Loving Homes</h1>
+                    <p class="tagline" data-translate="tagline">Where Your Dog Feels at Home</p>
+                </div>
+                <div class="header-right">
+                    <div class="language-toggle">
+                        <button id="lang-en" class="lang-btn active" aria-label="Switch to English" data-lang="en">EN</button>
+                        <button id="lang-zh" class="lang-btn" aria-label="Switch to Traditional Chinese" data-lang="zh">中</button>
+                        <button id="lang-ar" class="lang-btn" aria-label="Switch to Arabic" data-lang="ar">ع</button>
+                    </div>
+                    <nav role="navigation" aria-label="Main navigation">
+                        <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                        <ul class="nav-menu">
+                            <li><a href="index.html" data-translate="nav_home">Home</a></li>
+                            <li><a href="services.html" data-translate="nav_services">Services</a></li>
+                            <li><a href="packages.html" data-translate="nav_packages">Packages</a></li>
+                            <li><a href="contact.html" aria-current="page" data-translate="nav_contact">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="header-hours">
+                <p data-translate="header_hours">Open Daily: 9am - 6pm | <a href="contact.html">Contact Us</a></p>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p class="page-intro">Get in touch to book a stay or ask questions. We'll respond within 24 hours.</p>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-layout">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <h2>Get in Touch</h2>
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-type">Inquiry Type</label>
+                                <select id="form-type" name="formType" aria-describedby="form-type-desc">
+                                    <option value="">Select inquiry type</option>
+                                    <option value="quick">Quick Question</option>
+                                    <option value="booking">Booking Inquiry</option>
+                                    <option value="availability">Check Availability</option>
+                                    <option value="general">General Information</option>
+                                </select>
+                                <span id="form-type-desc" class="field-description">Choose the type of inquiry</span>
+                            </div>
+
+                            <div id="quick-question-toggle" class="form-group" style="display: none;">
+                                <label>
+                                    <input type="checkbox" id="quick-question" name="quickQuestion">
+                                    <span>I have a quick question (simplified form)</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="name">Name <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" required aria-required="true" aria-describedby="name-error name-desc">
+                                <span id="name-desc" class="field-description">Your full name</span>
+                                <span id="name-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required aria-required="true" aria-describedby="email-error email-desc">
+                                <span id="email-desc" class="field-description">We'll respond to this email</span>
+                                <span id="email-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group" id="phone-group">
+                                <label for="phone">Phone <span class="optional">(optional)</span></label>
+                                <input type="tel" id="phone" name="phone" aria-describedby="phone-desc">
+                                <span id="phone-desc" class="field-description">For urgent inquiries</span>
+                                <span id="phone-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <div class="form-group" id="service-group">
+                                <label for="service">Service Interested In <span class="optional">(optional)</span></label>
+                                <select id="service" name="service" aria-describedby="service-desc">
+                                    <option value="">Select a service</option>
+                                    <option value="boarding">Boarding</option>
+                                    <option value="daycare">Daycare</option>
+                                    <option value="grooming">Grooming</option>
+                                    <option value="packages">Packages</option>
+                                </select>
+                                <span id="service-desc" class="field-description">Which service are you interested in?</span>
+                            </div>
+
+                            <div class="form-group" id="contact-method-group">
+                                <label for="contact-method">Preferred Contact Method</label>
+                                <select id="contact-method" name="contactMethod" aria-describedby="contact-method-desc">
+                                    <option value="">Select preference</option>
+                                    <option value="email">Email</option>
+                                    <option value="phone">Phone</option>
+                                    <option value="whatsapp">WhatsApp</option>
+                                    <option value="any">Any method</option>
+                                </select>
+                                <span id="contact-method-desc" class="field-description">How would you like us to contact you?</span>
+                            </div>
+
+                            <div class="form-group" id="contact-time-group">
+                                <label for="contact-time">Best Time to Contact</label>
+                                <select id="contact-time" name="contactTime" aria-describedby="contact-time-desc">
+                                    <option value="">Select preference</option>
+                                    <option value="morning">Morning (9am - 12pm)</option>
+                                    <option value="afternoon">Afternoon (12pm - 5pm)</option>
+                                    <option value="evening">Evening (5pm - 8pm)</option>
+                                    <option value="any">Any time</option>
+                                </select>
+                                <span id="contact-time-desc" class="field-description">When is the best time to reach you?</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" rows="5" required aria-required="true" aria-describedby="message-error message-desc"></textarea>
+                                <span id="message-desc" class="field-description">Tell us about your pet's needs or ask your question</span>
+                                <span id="message-error" class="error-message" role="alert"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" id="submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading" style="display: none;">Sending...</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2>Location & Hours</h2>
+                        
+                        <div class="info-block">
+                            <h3>Address</h3>
+                            <p>123 Pet Care Road<br>Hong Kong</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Contact</h3>
+                            <p>Phone: <a href="tel:+85212345678">+852 1234 5678</a></p>
+                            <p>Email: <a href="mailto:info@lovinghomes.hk">info@lovinghomes.hk</a></p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Operating Hours</h3>
+                            <p><strong>Monday - Friday:</strong> 9am - 6pm</p>
+                            <p><strong>Saturday - Sunday:</strong> 10am - 4pm</p>
+                            <p class="hours-note">Emergency contact available 24/7 for current guests</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Map</h3>
+                            <div class="map-placeholder" role="img" aria-label="Map showing location of Loving Homes at 123 Pet Care Road, Hong Kong">
+                                <p>[Map Placeholder]</p>
+                                <p>123 Pet Care Road, Hong Kong</p>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Response Time</h3>
+                            <p>We respond to all inquiries within 24 hours during business days.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Loving Homes</h3>
+                    <p>Premium dog boarding and pet care services in Hong Kong</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>123 Pet Care Road<br>Hong Kong</p>
+                    <p>Phone: +852 1234 5678</p>
+                    <p>Email: info@lovinghomes.hk</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Monday - Friday: 9am - 6pm<br>Saturday - Sunday: 10am - 4pm</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Loving Homes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top" style="display: none;">
+        ↑
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/translate.js"></script>
+</body>
+</html>

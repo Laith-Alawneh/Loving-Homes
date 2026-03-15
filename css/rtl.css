@@ -1,0 +1,198 @@
+/* ============================================
+   Loving Homes - RTL (Right-to-Left) Stylesheet
+   Arabic Language Support
+   ============================================ */
+
+/* Apply RTL styles when dir="rtl" is set on html element */
+html[dir="rtl"] {
+    direction: rtl;
+}
+
+html[dir="rtl"] body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Header RTL */
+html[dir="rtl"] .header-content {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .header-right {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .nav-menu {
+    right: auto;
+    left: 0;
+}
+
+/* Navigation RTL */
+html[dir="rtl"] .nav-menu li {
+    margin-right: 0;
+    margin-left: var(--spacing-sm);
+}
+
+html[dir="rtl"] .nav-menu li:last-child {
+    margin-left: 0;
+}
+
+/* Hero Section RTL */
+html[dir="rtl"] .hero {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .hero-content {
+    text-align: right;
+}
+
+html[dir="rtl"] .hero-cta {
+    flex-direction: row-reverse;
+}
+
+/* Text Alignment RTL */
+html[dir="rtl"] .section-intro,
+html[dir="rtl"] .page-intro {
+    text-align: right;
+}
+
+html[dir="rtl"] .award-card,
+html[dir="rtl"] .service-content,
+html[dir="rtl"] .review-card {
+    text-align: right;
+}
+
+/* Lists RTL */
+html[dir="rtl"] .feature-list li {
+    padding-left: 0;
+    padding-right: var(--spacing-lg);
+}
+
+html[dir="rtl"] .feature-list li::before {
+    left: auto;
+    right: 0;
+}
+
+html[dir="rtl"] .next-steps li {
+    padding-left: 0;
+    padding-right: var(--spacing-lg);
+}
+
+html[dir="rtl"] .next-steps li::before {
+    left: auto;
+    right: 0;
+}
+
+/* Package Features RTL */
+html[dir="rtl"] .package-features {
+    text-align: right;
+}
+
+/* Service Detail RTL */
+html[dir="rtl"] .service-detail-content {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .service-detail-content:nth-child(even) {
+    flex-direction: row;
+}
+
+/* Form RTL */
+html[dir="rtl"] .form-group label {
+    text-align: right;
+}
+
+html[dir="rtl"] .form-group input,
+html[dir="rtl"] .form-group select,
+html[dir="rtl"] .form-group textarea {
+    text-align: right;
+}
+
+html[dir="rtl"] .field-description {
+    text-align: right;
+}
+
+html[dir="rtl"] .error-message {
+    text-align: right;
+}
+
+/* Contact Layout RTL */
+html[dir="rtl"] .contact-layout {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .info-block {
+    text-align: right;
+}
+
+/* Footer RTL */
+html[dir="rtl"] .footer-content {
+    direction: rtl;
+}
+
+html[dir="rtl"] .footer-section {
+    text-align: right;
+}
+
+html[dir="rtl"] .footer-bottom {
+    text-align: center;
+}
+
+/* Back to Top Button RTL */
+html[dir="rtl"] .back-to-top {
+    right: auto;
+    left: var(--spacing-lg);
+}
+
+/* Table RTL */
+html[dir="rtl"] .comparison-table {
+    direction: rtl;
+}
+
+html[dir="rtl"] .comparison-table th,
+html[dir="rtl"] .comparison-table td {
+    text-align: right;
+}
+
+html[dir="rtl"] .comparison-table td {
+    text-align: center;
+}
+
+/* Thank You Page RTL */
+html[dir="rtl"] .thank-you-content {
+    text-align: right;
+}
+
+html[dir="rtl"] .thank-you-info {
+    text-align: right;
+}
+
+html[dir="rtl"] .thank-you-info h2 {
+    text-align: center;
+}
+
+html[dir="rtl"] .thank-you-actions {
+    flex-direction: row-reverse;
+}
+
+/* CTA Section RTL */
+html[dir="rtl"] .cta-section {
+    text-align: right;
+}
+
+html[dir="rtl"] .cta-buttons {
+    flex-direction: row-reverse;
+}
+
+/* Package Badge RTL */
+html[dir="rtl"] .package-badge {
+    left: auto;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+/* Info Card RTL */
+html[dir="rtl"] .info-card {
+    border-left: none;
+    border-right: 4px solid var(--color-primary);
+}
